@@ -1,0 +1,11 @@
+# Binaries
+*.o
+*.out
+*.exe
+a.out
+main
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
